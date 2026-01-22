@@ -1,0 +1,78 @@
+{
+  "workflow_name": "Knowledge Search Assistant",
+  "workflow_description": "Single-agent workflow for searching through uploaded PDF documents to answer user queries with comprehensive responses and source citations",
+  "nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "User Query",
+      "nodeCategory": "input",
+      "position": {
+        "x": 100,
+        "y": 200
+      }
+    },
+    {
+      "id": "knowledge_search_agent",
+      "type": "Agent",
+      "label": "Knowledge Search Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6971f672d6d0dcaec111a0f4",
+      "agent_name": "Knowledge Search Agent",
+      "has_knowledge_base": true,
+      "rag_id": "6971f66042263af0ef9d4761",
+      "rag_name": "knowledgesearchpdfdatabaseru1x",
+      "position": {
+        "x": 400,
+        "y": 200
+      }
+    },
+    {
+      "id": "response_output",
+      "type": "Output",
+      "label": "Search Results",
+      "nodeCategory": "end",
+      "position": {
+        "x": 700,
+        "y": 200
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "user_input",
+      "target": "knowledge_search_agent"
+    },
+    {
+      "source": "knowledge_search_agent",
+      "target": "response_output"
+    }
+  ],
+  "agents": [
+    {
+      "agent_id": "6971f672d6d0dcaec111a0f4",
+      "name": "Knowledge Search Agent",
+      "type": "single",
+      "description": "Searches through uploaded PDF documents to answer user queries accurately, provides comprehensive responses with source citations, and maintains conversational context for follow-up questions",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "has_knowledge_base": true,
+      "rag_id": "6971f66042263af0ef9d4761",
+      "rag_name": "knowledgesearchpdfdatabaseru1x",
+      "response_schema_file": "response_schemas/knowledge_search_agent_response.json"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "6971f66042263af0ef9d4761",
+      "rag_name": "knowledgesearchpdfdatabaseru1x",
+      "name": "Knowledge Search PDF Database",
+      "description": "Knowledge base for storing and searching uploaded PDF documents to answer user queries with accurate information and source citations",
+      "used_by_agents": ["6971f672d6d0dcaec111a0f4"]
+    }
+  ],
+  "trigger": "Search button or Enter key in Chat Interface",
+  "created_at": "2026-01-22T00:00:00Z"
+}

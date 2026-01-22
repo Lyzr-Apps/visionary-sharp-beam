@@ -1,0 +1,28 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "6971f672d6d0dcaec111a0f4",
+  "test_message": "What are the key findings in the research paper?",
+  "expected_purpose": "research",
+  "timestamp": "2026-01-22T10:06:27.526521",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "answer": "I was unable to locate specific research paper content in the knowledge base provided. There are no key findings available for review or summary at this time. Please upload or specify the title of the research paper you would like me to analyze.",
+      "sources": [],
+      "confidence": 0.0,
+      "related_topics": [],
+      "follow_up_suggestions": [
+        "Can you specify the research paper's title?",
+        "Would you like to upload the paper for analysis?"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-15T13:06:49Z",
+      "documents_searched": 0
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"answer\": \"I was unable to locate specific research paper content in the knowledge base provided. There are no key findings available for review or summary at this time. Please upload or specify the title of the research paper you would like me to analyze.\",\n    \"sources\": [],\n    \"confidence\": 0.0,\n    \"related_topics\": [],\n    \"follow_up_suggestions\": [\n      \"Can you specify the research paper's title?\",\n      \"Would you like to upload the paper for analysis?\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Knowledge Search Agent\",\n    \"timestamp\": \"2024-06-15T13:06:49Z\",\n    \"documents_searched\": 0\n  }\n}"
+}

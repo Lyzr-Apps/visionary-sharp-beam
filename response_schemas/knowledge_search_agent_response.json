@@ -1,0 +1,67 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "6971f672d6d0dcaec111a0f4",
+  "agent_purpose": "research",
+  "description": "Searches through uploaded PDF documents and returns comprehensive answers with source citations, confidence scores, related topics, and follow-up suggestions",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "any"
+      ],
+      "confidence": "number",
+      "related_topics": [
+        "any"
+      ],
+      "follow_up_suggestions": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "documents_searched": "number"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "answer": "I was unable to locate specific research paper content in the knowledge base provided. There are no key findings available for review or summary at this time. Please upload or specify the title of the research paper you would like me to analyze.",
+      "sources": [],
+      "confidence": 0.0,
+      "related_topics": [],
+      "follow_up_suggestions": [
+        "Can you specify the research paper's title?",
+        "Would you like to upload the paper for analysis?"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-15T13:06:49Z",
+      "documents_searched": 0
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-22T10:06:27.527232",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "answer": "I was unable to locate specific research paper content in the knowledge base provided. There are no key findings available for review or summary at this time. Please upload or specify the title of the research paper you would like me to analyze.",
+      "sources": [],
+      "confidence": 0.0,
+      "related_topics": [],
+      "follow_up_suggestions": [
+        "Can you specify the research paper's title?",
+        "Would you like to upload the paper for analysis?"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-15T13:06:49Z",
+      "documents_searched": 0
+    }
+  },
+  "test_passed": true
+}
